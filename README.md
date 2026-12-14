@@ -1,18 +1,18 @@
 # Scam Spotters
 
-An interactive cyber security training platform written in Python designed to simulate real-world phishing attacks and social engineering vectors via text, email, and voice transcripts.
+An interactive cybersecurity training tool written in Python designed to simulate real-world phishing and social engineering scams via text, email, and voice transcripts.
 
 ## Project Architectural Overview
-Developed as a collaborative hackathon prototype by a 4-member engineering team, Scam Spotters is an interactive training simulation designed to mitigate social engineering vulnerabilities. By algorithmically parsing interactive user inputs against simulated phishing indicators—including malicious domain patterns, high-pressure communication strategies, and credential harvesting scripts—the system evaluates user security awareness in real time.
+Developed as a collaborative hackathon prototype (1st Place Winner - M&T Bank Challenge at MorganHacks 2026) by a 4-person engineering team, Scam Spotters is an interactive training simulation designed to mitigate social engineering vulnerabilities. By algorithmically parsing interactive user inputs against simulated phishing indicators—including malicious domain patterns, high-pressure communication strategies, and credential harvesting scripts—the system evaluates user security awareness in real time.
 
 ### Key Software Engineering Patterns Featured:
-* **Interactive Simulation Engine:** Employs a branching state machine logic to drive user interactions across complex email and voice social engineering transcripts.
-* **Algorithmic Risk Profiling:** Parses user detection metrics against embedded social engineering indicators to generate an instant security posture score.
-* **Collaborative Version Control Architecture:** Structured and deployed under rigid agile deadlines, leveraging distributed Git workflows for seamless multi-developer code integration.
+* **Interactive Simulation Engine:** Uses branching quiz logic to guide users through realistic email, text, and voice scam scenarios.
+* **Algorithmic Risk Scoring:** Evaluates user choices against common phishing red flags to calculate an instant awareness score.
+* **Collaborative Version Control Architecture:** Developed on a 4-person team using Git and Github to merge features cleanly using tight hackathon deadlines.
 
 ## Tech Stack & Technical Domain
 * **Language:** Python 3.x
-* **Core Paradigms:** Functional programming, interactive CLI flows, state-driven execution.
+* **Concepts:** Input Parsing, Rule-Based Pattern Detection, Unit Testing (unittest), CLI Interaction.
 * **Domains Addressed:** Cyber Security, Security Informatics, Social Engineering Mitigation.
 
 ## Structural Layout
@@ -29,7 +29,7 @@ scam-spotters/
 ```
 
 ## Installation and Execution
-1. Clone the clean code repository:
+1. Clone the repository:
    ```bash
    git clone https://github.com/micur7-lang/scam-spotters.git
    ```
